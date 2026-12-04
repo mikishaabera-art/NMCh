@@ -316,6 +316,81 @@ header p:last-child {
 .menu-links.open {
   display: block;
 }
+ .home-welcome {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.welcome-card {
+    background: white;
+    padding: 25px 18px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #dce8df;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.welcome-card h2 {
+    color: #124d32;
+    font-size: 23px;
+}
+
+.welcome-card p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+.welcome-icon {
+    font-size: 40px;
+}
+
+.welcome-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.welcome-buttons a {
+    background: #124d32;
+    color: white;
+    padding: 11px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.verse-card {
+    background: linear-gradient(135deg, #124d32, #23734b);
+    color: white;
+    padding: 25px 18px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.verse-card p {
+    font-size: 19px;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    .home-welcome {
+        padding: 12px;
+    }
+
+    .welcome-card h2 {
+        font-size: 20px;
+    }
+
+    .welcome-buttons a {
+        width: 85%;
+    }
+}
 </style><nav>
   <div class="top-controls">
   <select id="languageSelect" aria-label="Choose language">
