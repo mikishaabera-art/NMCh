@@ -260,41 +260,70 @@ header p:last-child {
  
 
 <style>
+/* Modern Church Menu */
+
 .menu-button {
-  display: block;
-  background: #124d32;
-  color: white;
-  border: none;
-  padding: 10px 16px;
-  font-size: 26px;
-  cursor: pointer;
-  margin-left: auto;
+    display: block;
+    background: linear-gradient(135deg, #124d32, #23734b);
+    color: white;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
 }
+
 .menu-links {
-  display: none;
-  position: fixed;
-  top: 55px;
-  left: 0;
-  width: 230px;
-  max-width: 75vw;
-  max-height: calc(100vh - 55px);
-  overflow-y: auto;
-  text-align: left;
-  padding: 10px;
-  background: #e5efe7;
-  z-index: 10000;
-  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    display: none;
+    position: fixed;
+    top: 65px;
+    right: 10px;
+    left: auto;
+    width: 260px;
+    max-width: 85vw;
+    max-height: 75vh;
+    overflow-y: auto;
+    text-align: left;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 12px;
+    border-top: 5px solid #d4af37;
+    z-index: 10000;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
 }
 
 .menu-links a {
-  display: block;
-  color: #124d32;
-  text-decoration: none;
-  font-weight: bold;
-   font-size: 13px;
-  padding: 10px 8px;
-  border-bottom: 1px solid #d0dfd3;
-  white-space: normal;
+    display: block;
+    color: #124d32;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 13px 10px;
+    border-bottom: 1px solid #e5efe7;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.menu-links a:hover {
+    background: #e5efe7;
+    color: #23734b;
+    padding-left: 18px;
+}
+
+.menu-links.open {
+    display: block;
+}
+
+.settings-menu summary {
+    color: #124d32;
+    font-weight: bold;
+    padding: 13px 10px;
+    cursor: pointer;
+}
+
+.settings-menu a {
+    padding-left: 25px;
 }
 
 .menu-links.open {
