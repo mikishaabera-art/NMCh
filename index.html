@@ -167,6 +167,58 @@ body {
   body {
     margin-left: 0;
   }
+}/* Modern Church Header Design */
+
+header {
+    background: linear-gradient(135deg, #124d32, #23734b);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 5px solid #d4af37;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-shadow: 1px 2px 4px rgba(0,0,0,0.3);
+}
+
+header img {
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+header p {
+    font-size: 17px;
+    margin: 15px auto;
+    max-width: 800px;
+}
+
+header p:last-child {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 12px;
+    padding: 12px;
+    font-style: italic;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+    header {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
 }
 </style>
 
