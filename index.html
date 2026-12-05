@@ -241,7 +241,62 @@ header p:last-child {
     cursor: pointer;
 }
 </style>
+/* Home header animation */
+header h1 {
+  animation: fadeInDown 2s ease both;
+}
 
+header img:nth-of-type(1) {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+header img:nth-of-type(2) {
+  animation: slowZoom 18s ease-in-out infinite alternate;
+}
+
+header p {
+  animation: fadeInUp 2.5s ease both;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes slowZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
 <header>
 <h1>ነክሪ እናት ቃል ሕይወት ቤተክርስቲያን</h1>
 
